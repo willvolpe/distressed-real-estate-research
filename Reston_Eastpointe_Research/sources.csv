@@ -1,0 +1,16 @@
+source_id,title,url,source_date,notes
+SEC2017,Final CMBS prospectus,https://www.sec.gov/Archives/edgar/data/1013611/000153949717000518/n882_424b2-x10.htm,2017-03-29,"Annex A-3 Reston EastPointe; loan 12; historic and underwritten figures"
+SEC2026,November distribution report,https://www.sec.gov/Archives/edgar/data/1695154/000188852426021080/jpc17jp5_ex991-202611.htm,2026-11-27,"Pages 17 19 20; servicer loan ID 30312235; commentary dated 2026-11-12"
+COUNTY,Fairfax County property assessment portal,https://icare.fairfaxcounty.gov/ffxcare/,2026-12-21,"Search 11091 SUNSET HILLS; Values and Profile; retrieved 2026-12-22"
+ASSESS_API,Fairfax County assessment API,https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/OpenData_A6/FeatureServer/2,2026-12-22,"PARID = '0183 06  0010'; current and prior assessment"
+SALES,Fairfax County sales API,https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Tax_Administration_Real_Estate_Sales_Data/FeatureServer/0,2026-12-22,"PARID = '0183 06  0010'; duplicated 2006 and 2016 sales deduplicated"
+FITCH24,Fitch rating action,https://www.fitchratings.com/research/structured-finance/fitch-downgrades-jpmdb-2017-c5-jpmcc-2017-jp5-jpmcc-2017-jp6-outlook-negative-24-06-2024,2024-06-24,"Use source-linked rating commentary"
+FITCH25,Fitch rating action,https://www.fitchratings.com/research/structured-finance/fitch-downgrades-jpmcc-2017-jp5-15-05-2025,2025-05-15,"Receiver and historical performance"
+FITCH25COPY,Public republication of Fitch commentary,https://bankrupt.com/TCR_Public/250525.mbx,2025-05,"Historical occupancy and DSCR"
+DXC,DXC corporate announcement,https://investors.dxc.com/investor-news/news-details/2018/DXC-Technology-Completes-Separation-Of-U.S.-Public-Sector-Business-Combining-With-Vencore-And-KeyPoint-To-Form-Perspecta/default.aspx,2018-06-01,Vencore and Perspecta relationship
+VEDP,Virginia Economic Development Partnership,https://www.vedp.org/press-release/2022-11/smartroof-fairfax-county,2022-11-28,SmartRoof announced relocation
+TW,Transwestern broker listing,https://transwestern.com/property/reston-eastpointe,2026-12-22,"Retrieved date; advertised space not actual vacancy"
+NEWS,CMBS.news loan data aggregator,https://cmbs.news/property/reston-eastpointe-reston-va/,2026-12-22,"Secondary; older ABS-EE-based occupancy/DSCR; not latest trustee financials"
+NEWMARK,Newmark Q4 2025 office report,https://nmrk.imgix.net/uploads/fields/pdf-market-reports/4Q25-Northern-Virginia-Office-Market-Report_2026-01-16-213717_qvkz.pdf,2026-01-16,Page 19; all classes
+AY,Avison Young Q3 2026 office report,https://www.avisonyoung.us/documents/d/washington-dc-metro/northern-virginia-q3-2026-office-market-report,2026-Q3,Page 16; availability not vacancy
+CW,Cushman Wakefield Q1 2026 office report,https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q1/us-reports/office/northern-virginia_americas_marketbeat_office_q12026.pdf,2026-Q1,Combined Reston/Herndon

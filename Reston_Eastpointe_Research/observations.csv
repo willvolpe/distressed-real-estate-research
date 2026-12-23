@@ -1,0 +1,54 @@
+metric,period,value,unit,status,source_id,notes
+rentable_area,2017,195230,sf,reported,SEC2017,Original underwriting area basis
+year_built,2007,2007,year,reported,SEC2017,
+purchase_price,2016-11-10,58000000,USD,reported,SALES,
+principal_balance,2016-11-08,38000000,USD,reported,SEC2017,
+interest_rate,2016-11-08,4.2,percent,reported,SEC2017,Fixed interest only
+loan_term,2016-11-08,84,months,reported,SEC2017,
+sponsor_equity,2016-11,25068492,USD,reported,SEC2017,
+closing_costs,2016-11,1832242,USD,reported,SEC2017,
+upfront_reserves,2016-11,3236250,USD,reported,SEC2017,
+appraisal_as_is,2016-10-05,58000000,USD,reported,SEC2017,
+appraisal_hypothetical_as_is,2016-10-05,61200000,USD,reported,SEC2017,Assumes specified leasing reserves
+noi,2013,4344877,USD,reported,SEC2017,Historical
+noi,2014,4469173,USD,reported,SEC2017,Historical
+noi,2015,5068734,USD,reported,SEC2017,Historical
+noi_ttm,2016-09,5024264,USD,reported,SEC2017,Trailing 12 months
+noi_underwritten,2017,3963934,USD,underwriting,SEC2017,
+ncf_underwritten,2017,3529182,USD,underwriting,SEC2017,
+revenue_underwritten,2017,6041200,USD,underwriting,SEC2017,
+expenses_underwritten,2017,2077266,USD,underwriting,SEC2017,
+dscr_ncf_underwritten,2017,2.18,ratio,underwriting,SEC2017,
+debt_yield_noi_underwritten,2017,10.4,percent,underwriting,SEC2017,
+occupancy,2016-08-31,85.6,percent,reported,SEC2017,
+occupancy,2019,98,percent,reported,FITCH24,
+occupancy,2020,56,percent,reported,FITCH24,
+occupancy,2023-12,66.8,percent,reported,FITCH24,
+dscr_noi,2023-12,1.76,ratio,reported,FITCH24,
+occupancy,2024-09,60,percent,reported,FITCH25COPY,
+dscr_noi,2024-09,1.72,ratio,reported,FITCH25COPY,
+occupancy,2026-04,60,percent,secondary,NEWS,Last reported in older data series; not current
+dscr_noi_older_series,2026-04,2.15,ratio,secondary,NEWS,Financial period not independently verified; conflicts with newer trustee report
+appraisal,2025-12-12,26700000,USD,reported,SEC2026,
+noi,2025-12-31,-1063851,USD,reported,SEC2026,Trustee special servicing detail; DSCR date 12/31/25
+dscr,2025-12-31,-0.65,ratio,reported,SEC2026,Trustee special servicing detail
+principal_balance,2026-11,38000000,USD,reported,SEC2026,
+outstanding_pi_advances,2026-11,812154.46,USD,reported,SEC2026,
+servicer_advances,2026-11,294909.42,USD,reported,SEC2026,
+tenant_vencore_area_share,2016-08-31,54.8,percent,reported,SEC2017,
+tenant_vencore_base_rent_share,2016-08-31,66.1,percent,reported,SEC2017,Includes subleased spaces
+tenant_vencore_vacated_sf,2016-06,25348,sf,reported,SEC2017,
+tenant_smartroof_announced_space,2022-11-28,25000,sf,reported,VEDP,Announced relocation not verified current rent roll
+tenant_nrp_area_share,2026-05,6,percent,reported,SEC2026,
+tenant_nrp_lease_term,2026-05,10,years,reported,SEC2026,
+tenant_nrp_rent_abatement,2026-05,15,months,reported,SEC2026,
+advertised_direct_space_sum,2026-12-22,128493,sf,derived,TW,Sum of nine listed suites; may overlap; not actual vacancy
+reston_inventory,2025-Q4,18441501,sf,reported,NEWMARK,
+reston_vacancy,2025-Q4,23.2,percent,reported,NEWMARK,
+reston_net_absorption_ytd,2025-Q4,-128339,sf,reported,NEWMARK,
+reston_asking_rent,2025-Q4,38.06,USD/sf/year,reported,NEWMARK,
+reston_inventory,2026-Q3,19496639,sf,reported,AY,Different provider universe
+reston_availability,2026-Q3,21.3,percent,reported,AY,Not vacancy
+reston_net_absorption_ytd,2026-Q3,174162,sf,reported,AY,
+reston_asking_rent,2026-Q3,36.18,USD/sf/year,reported,AY,
+reston_herndon_net_absorption_quarter,2026-Q1,89800,sf,reported,CW,Combined geography

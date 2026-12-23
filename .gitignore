@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pem
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+training/
+private/
+models/
+reports/
